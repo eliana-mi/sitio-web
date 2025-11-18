@@ -1,0 +1,114 @@
+/* ===== MENÚ MODERNO ===== */
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px 0;
+    background: rgba(68, 86, 167, 0.15);
+    backdrop-filter: blur(12px);
+    border-bottom: 2px solid rgba(127, 235, 181, 0.3);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 12px;
+    color: #ffffff;
+    transition: 0.3s ease;
+}
+
+/* Hover */
+nav a:hover {
+    background: rgba(255, 255, 255, 0.30);
+    color: #000;
+}
+
+/* Página activa */
+nav a.activo {
+    background: rgba(255, 255, 255, 0.45);
+    color: #000;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    font-weight: 700;
+}
+
+header {
+    width: 100%;
+    text-align: center;
+    font-size: 38px;
+    font-weight: 800;
+    color: white;
+    margin: 25px 0;
+    text-shadow: 0px 4px 18px rgba(0,0,0,0.7);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+
+    /* AQUÍ CAMBIAS EL COLOR DEL FONDO SIN QUITAR EL GIF */
+    /* Cambia el color de los rgba para cambiar el tono */
+    background: 
+        linear-gradient(rgba(11, 8, 46, 0.45), rgba(61, 160, 110, 0.45)),
+        url("fondo\ menu.gif") center/cover fixed no-repeat;
+    
+    color: #ffffff;
+}
+
+/* Imágenes */
+.imagen {
+  width: 100%;
+  max-height: 600px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+/* ===== CONTENIDO CENTRADO Y BONITO ===== */
+.contenedor {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+/* Títulos dentro del contenido */
+.contenedor h2 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 0 4px 12px rgba(201, 73, 73, 0.7);
+}
+
+/* Párrafos */
+.contenedor p {
+    color: #f2f2f2;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-top: 15px;
+    text-align: justify;
+}
+
+/* Imagen centrada */
+.imagen {
+    width: 70%;
+    max-width: 500px;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+}
+
